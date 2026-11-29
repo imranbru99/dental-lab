@@ -250,5 +250,7 @@ Staff: bench-facing status updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
